@@ -318,8 +318,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 ## Contact
 
 **Piyush Aryan**
-- GitHub: [@piyushnirvana](https://github.com/piyushnirvana)
-- Email: [your-email@example.com]
+- GitHub: [@piyushnirvana](https://github.com/piyushnirvana) / [@PiyushAryan](https://github.com/PiyushAryan)
 
 ---
 
