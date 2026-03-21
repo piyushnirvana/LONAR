@@ -54,3 +54,31 @@ target_link_libraries(
         llama
         ggml
 )
+
+# ===== Piper TTS Library =====
+# This is a stub implementation that signals the Kotlin layer to use Android's
+# built-in TTS. Full Piper integration requires additional dependencies:
+# - onnxruntime for Android
+# - piper-phonemize library
+# - espeak-ng data
+
+add_library(
+        piper_tts
+        SHARED
+        piper_tts_jni.cpp
+)
+
+target_compile_options(piper_tts PRIVATE
+        -O3
+        -ffast-math
+)
+
+set_target_properties(piper_tts PROPERTIES
+        CXX_STANDARD 17
+        CXX_STANDARD_REQUIRED ON
+)
+
+target_link_libraries(
+        piper_tts
+        ${log-lib}
+)

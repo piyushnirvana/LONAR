@@ -4,6 +4,12 @@
 
     <!-- Required for downloading models from Hugging Face -->
     <uses-permission android:name="android.permission.INTERNET" />
+    
+    <!-- Required for voice recognition (Vosk) -->
+    <uses-permission android:name="android.permission.RECORD_AUDIO" />
+    
+    <!-- Hardware feature declarations -->
+    <uses-feature android:name="android.hardware.microphone" android:required="false" />
 
     <application
         android:allowBackup="true"
